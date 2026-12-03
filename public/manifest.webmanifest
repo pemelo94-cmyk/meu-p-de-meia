@@ -1,0 +1,32 @@
+{
+  "name": "Poupa+ — Objetivos de Poupança",
+  "short_name": "Poupa+",
+  "description": "Acompanha os teus objetivos de poupança, regista depósitos flexíveis e completa o desafio das 52 semanas.",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#168a4c",
+  "background_color": "#f7fbf8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
